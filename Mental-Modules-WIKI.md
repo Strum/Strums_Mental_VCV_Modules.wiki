@@ -70,9 +70,9 @@ Knobs - Outputs constants continous or stepped by integer ro semitone, uni or bi
 
 Gate Maker - Counter with delay before opening and after closing, cycle or one shot mode
 
-Master Clock - 
+Master Clock - Clock with BPM Tempo and time signature
 
-Quad LFO - 
+Quad LFO - 4 LFO's in a compact panel with synced modes similar to Batumi
 
 ## User Manual
 
