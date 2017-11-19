@@ -1,5 +1,10 @@
 Welcome to the Strum's Mental VCV Modules wiki.
 
+The modules are mostly utilities and I have tried to make them as small as possible to take up less space in the rack.
+I've tried to maintain a consistent look across the modules and will eventually reskin them to make them look better.
+
+Generally inputs are on the left and outputs on the right.
+
 ## Module List
 
 Chord - 
@@ -85,12 +90,14 @@ The default chord is a Major 7th, A Dominant 7th chord can be created by applyin
 
 Chords can be made 3 note by making the 1 for 7 input true, this substitutes the tonic an octave higher for the 7th in the chords.
 
+The inversion controls (knob and CV) select between root position, 1st, 2nd and 3rd inversions and the voicing controls select between closed, drop 2, drop 3, drop 2 and 4, and spread voicings of the selected inversion.
+
 A system of muxes and gates can be used to make chords follow a scale diatonically as the input note changes.
 Applying random gates to the extension inputs and CVs to the voicing and inversion inputs can produce interesting results.
 
 An arpeggiator can be made by running the outputs into a sequential switch.
 
-The patches in the Demo_Patches folder have examples of how the module can be used
+The patches in the Demo_Patches folder have examples of how the module can be used.
 
 ### Gates
 ### Logic
@@ -116,3 +123,11 @@ The patches in the Demo_Patches folder have examples of how the module can be us
 ### Gate Maker
 ### Master Clock
 ### Quad LFO
+
+The quad LFO module has 4 LFOs with CV control and a much wider range than the fundamental LFO.
+The module features 5 different modes of operation selected with the mode button.
+mode 1 ( leftmost led lit ) - 4 independent LFOs
+mode 2 ( second from left led lit ) - Quadrature mode, Oscillators locked to same frequency as the left most oscillator but the oscillators are set 90, 180, and 270 degrees out of phase with it respectively.
+mode 3 ( middle led lit ) - Free Phase mode, similar to mode 2 but the slider of the 3 slave oscillators adjusts it's phase.
+mode 4 ( second from right led lit ) - Clock Divider mode - The sliders of the 3 right most oscillators sets their frequency at integer divisions of the master clock from 1 to 12.
+mode 5 ( right most led lit ) - Clock multiplier mode - The sliders of the 3 right most oscillators sets their frequency at integer multiples of the master clock from 1 to 12.
