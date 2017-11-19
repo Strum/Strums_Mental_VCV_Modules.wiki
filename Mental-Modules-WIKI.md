@@ -125,9 +125,15 @@ The patches in the Demo_Patches folder have examples of how the module can be us
 ### Quad LFO
 
 The quad LFO module has 4 LFOs with CV control and a much wider range than the fundamental LFO.
+
 The module features 5 different modes of operation selected with the mode button.
+
 mode 1 ( leftmost led lit ) - 4 independent LFOs
+
 mode 2 ( second from left led lit ) - Quadrature mode, Oscillators locked to same frequency as the left most oscillator but the oscillators are set 90, 180, and 270 degrees out of phase with it respectively.
+
 mode 3 ( middle led lit ) - Free Phase mode, similar to mode 2 but the slider of the 3 slave oscillators adjusts it's phase.
+
 mode 4 ( second from right led lit ) - Clock Divider mode - The sliders of the 3 right most oscillators sets their frequency at integer divisions of the master clock from 1 to 12.
+
 mode 5 ( right most led lit ) - Clock multiplier mode - The sliders of the 3 right most oscillators sets their frequency at integer multiples of the master clock from 1 to 12.
