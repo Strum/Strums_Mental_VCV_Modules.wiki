@@ -100,9 +100,20 @@ An arpeggiator can be made by running the outputs into a sequential switch.
 The patches in the Demo_Patches folder have examples of how the module can be used.
 
 ### Gates
+
+The Gates module has 4 gates that can be controlled with the button or by gate signal at the cv input, engaging the button or applying logic true to the cv input closes the gate and disconnects the input signal from the output.
 ### Logic
+
+The Logic module consists of 2 2 input gates with and and or outputs at the top, 2 logic inverters in the middle and a 5 input or gate at the bottom.
+
 ### Mults
+
+2 5 output multiples in a 2 rack unit panel, inputs at the top of each group, outputs below.
+
 ### Muxes
+
+2 2 input multiplexers and a 4 input cv controlled multiplexer. Apply logic true to the select input to send input 2 to the output, otherwise input 1 is routed to the output. The 4 way mux takes a cv in and selects from the inputs based on the level of the cv.
+
 ### Quantiser
 ### SubMixer
 ### A/B Switches
