@@ -35,9 +35,6 @@ Gate/Trigger outputs yellow
 
 
 Chord - 
-
-![Chord](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Chord.png)
-
   Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord
   from it based on various parameters and logic inputs.
 
@@ -112,6 +109,9 @@ Quad LFO - 4 LFO's in a compact panel with synced modes similar to Batumi
 ## User Manual
 
 ### Chord
+
+![Chord](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Chord.png)
+
 The chord module takes an input pitch CV and creates a set of CVs from it that form a chord  based on the inversion and voicing parameters, and the logic inputs.
 
 The module has 2 sets of outputs, the top set outputs the chord in root position regardless of the inversion and voicing parameters and the extensions added by the logic inputs and the bottom set change as the inversion, voicing and logic inputs change.
