@@ -33,7 +33,11 @@ Gate/Trigger outputs yellow
 
 ## Module List
 
+
 Chord - 
+
+![Chord](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Chord.png)
+
   Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord
   from it based on various parameters and logic inputs.
 
