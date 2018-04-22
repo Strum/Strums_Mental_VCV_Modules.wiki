@@ -8,16 +8,28 @@ Generally inputs are on the left and outputs on the right.
 I/O sockets are colour coded.
 
 Audio inputs purple
+
 ![Audio Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/InPort.svg)
+
 Audio outputs red
+
+![Audio Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/OutPort.svg)
 
 CV inputs dark green
 
+![CV Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/CVInPort.svg)
+
 CV outputs light green
+
+![CV Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/CVOutPort.svg)
 
 Gate/Trigger inputs orange
 
+![Gate/Trigger Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-resources/blob/master/images/GateInPort.svg)
+
 Gate/Trigger outputs yellow
+
+![Gate/Trigger Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/GateOutPort.svg)
 
 ## Module List
 
