@@ -5,6 +5,15 @@ I've tried to maintain a consistent look across the modules and will eventually 
 
 Generally inputs are on the left and outputs on the right.
 
+I/O sockets are colour coded.
+
+Audio inputs purple
+Audio outputs red
+CV inputs dark green
+CV outputs light green
+Gate/Trigger inputs orange
+Gate/Trigger outputs yellow
+
 ## Module List
 
 Chord - 
