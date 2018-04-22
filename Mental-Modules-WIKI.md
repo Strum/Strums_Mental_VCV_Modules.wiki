@@ -142,6 +142,7 @@ The Logic module consists of 2 2 input gates with and and or outputs at the top,
 
 ### Quantiser
 ### SubMixer
+![SubMixer](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Sub_Mixer.png)
 ### A/B Switches
 ![A/B Switches](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/AB_switches.png)
 ### Buttons  
