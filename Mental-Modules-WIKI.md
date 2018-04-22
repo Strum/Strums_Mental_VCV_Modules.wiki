@@ -133,6 +133,7 @@ The patches in the Demo_Patches folder have examples of how the module can be us
 
 The Gates module has 4 gates that can be controlled with the button or by gate signal at the cv input, engaging the button or applying logic true to the cv input closes the gate and disconnects the input signal from the output.
 ### Logic
+![Logic Gates](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Logic.png)
 
 The Logic module consists of 2 2 input gates with and and or outputs at the top, 2 logic inverters in the middle and a 5 input or gate at the bottom.
 
@@ -145,6 +146,7 @@ The Logic module consists of 2 2 input gates with and and or outputs at the top,
 2 2 input multiplexers and a 4 input cv controlled multiplexer. Apply logic true to the select input to send input 2 to the output, otherwise input 1 is routed to the output. The 4 way mux takes a cv in and selects from the inputs based on the level of the cv.
 
 ### Quantiser
+![Quantiser](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Quantiser.png)
 ### SubMixer
 ![SubMixer](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Sub_mixer.png)
 ### A/B Switches
@@ -168,7 +170,12 @@ The Logic module consists of 2 2 input gates with and and or outputs at the top,
 ### Knobs
 ### Gate Maker
 ### Master Clock
+
+![Master Clock](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Master_Clock.png)
+
 ### Quad LFO
+
+![Quad LFO](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Quad_LFO.png)
 
 The quad LFO module has 4 LFOs with CV control and a much wider range than the fundamental LFO.
 
