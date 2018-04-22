@@ -8,7 +8,7 @@ Generally inputs are on the left and outputs on the right.
 I/O sockets are colour coded.
 
 Audio inputs purple
-
+![Audio Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/InPort.svg)
 Audio outputs red
 
 CV inputs dark green
