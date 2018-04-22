@@ -152,7 +152,7 @@ The Logic module consists of 2 2 input gates with and and or outputs at the top,
 ### Buttons  
 ### Mixer
 
-https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Master_Mixer.png
+![Master Mixer](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Master_Mixer.png)
 
 ### Clipper
 ### Wave Folder  
