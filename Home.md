@@ -75,7 +75,7 @@ Generally inputs are on the left and outputs on the right.
 
 - **[8 to 1 Mux](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/8-to-1-Mux)** - The reverse of the 8 way switch, 8 inputs 1 out selected with 3 logic inputs
 
-- **[Dual Counters](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Counters)** - for euclidean rhythms
+- **[Counters](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Counters)** - for euclidean rhythms
 
 - **[Knobs](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Knobs)** - Outputs constants continous or stepped by integer or semitone, uni or bipolar
 
