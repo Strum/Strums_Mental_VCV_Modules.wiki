@@ -1,4 +1,4 @@
-![Mental Modules](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Module_set.PNG)
+![Mental Modules](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Set.png)
 
 ## Welcome to the Strum's Mental VCV Modules wiki ##
 
@@ -11,27 +11,27 @@ Generally inputs are on the left and outputs on the right.
 
 - *Audio inputs* - purple
 
-![Audio Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/InPort.svg)
+![Audio Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Resources/blob/master/images/components/InPort.svg)
 
 - *Audio outputs* - red
 
-![Audio Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/OutPort.svg)
+![Audio Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Resources/blob/master/images/components/OutPort.svg)
 
 - *CV inputs* - dark green
 
-![CV Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/CVInPort.svg)
+![CV Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Resources/blob/master/images/components/CVInPort.svg)
 
 - *CV outputs* - light green
 
-![CV Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/CVOutPort.svg)
+![CV Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Resources/blob/master/images/components/CVOutPort.svg)
 
 - *Gate/Trigger* - inputs orange
 
-![Gate/Trigger Input Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-resources/blob/master/images/GateInPort.svg)
+![Gate/Trigger Input Socket](https://github.com/Strum/Mental-Modules-Wiki-resources/blob/master/images/components/GateInPort.svg)
 
 - *Gate/Trigger* - outputs yellow
 
-![Gate/Trigger Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/GateOutPort.svg)
+![Gate/Trigger Output Socket](https://github.com/Strum/Mental-Modules-Wiki-Resources/blob/master/images/components/GateOutPort.svg)
 
 ## Module List ##
 
