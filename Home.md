@@ -63,7 +63,7 @@ Generally inputs are on the left and outputs on the right.
 
 - **[Sums](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Sums)** - 2 * 5 into 1 summing mixers, useful for adding cvs for pitch and modulation   
 
-- **[Clock Divider](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Clock Divider)** -  clock divider with binary divisions and extra divisions 3,5,7 and 12
+- **[Clock Divider](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Clock-Divider)** -  clock divider with binary divisions and extra divisions 3,5,7 and 12
   
 - **[Cartesian Sequencer](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Cartesian-Sequencer)** - Cartesian sequencer similar to make noise rene.
   
