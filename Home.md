@@ -37,13 +37,13 @@ Generally inputs are on the left and outputs on the right.
 
 - **Chord** - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
 
-- ### Gates ### - Manual or remotely controllable gates
+- ** Gates ** - Manual or remotely controllable gates
 
-- ### Logic ### - Various logic gates
+- ** Logic ** - Various logic gates
 
-- ### Mults ### - Simple 2*5 Multiples
+- ** Mults ** - Simple 2*5 Multiples
 
-- ### Muxes ### - 2 * 2 into 1 muxes and 1 4 into 1 mux
+- ** Muxes ** - 2 * 2 into 1 muxes and 1 4 into 1 mux
 
 - ### Quantiser ### - Takes inputs pitchs and quantises to scale selected by buttons for each pitch. Also functions as a pitch reference
 
