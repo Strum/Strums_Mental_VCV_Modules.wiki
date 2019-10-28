@@ -53,7 +53,7 @@ Generally inputs are on the left and outputs on the right.
 
 - **[Buttons](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Buttons)** - Buttons for controlling other modules manually 7 On/off switches in the top section and 7 momentary buttons in the lower.
   
-- **[Mixer](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mixer)** -  12 Channel Mixer with 2 auxiliary sends and returns and channel mutes.
+- **[Mixer](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Master-Mixer)** -  12 Channel Mixer with 2 auxiliary sends and returns and channel mutes.
 
 - **[Clipper](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Clipper)** - Simple Clipping distortion
 
