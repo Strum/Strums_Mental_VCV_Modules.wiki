@@ -1,6 +1,6 @@
 ### Quad LFO
 
-![Quad LFO](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Quad_LFO.png)
+![Quad LFO](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/QuadLFO.png)
 
 The quad LFO module has 4 LFOs with CV control and a much wider range than the fundamental LFO.
 
