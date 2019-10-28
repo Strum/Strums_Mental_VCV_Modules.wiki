@@ -35,7 +35,7 @@ Generally inputs are on the left and outputs on the right.
 
 ## Module List ##
 
-- ### Chord ### - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
+- ### Chord - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
 
 - ### Gates ### - Manual or remotely controllable gates
 
@@ -81,6 +81,6 @@ Generally inputs are on the left and outputs on the right.
 
 - ### Gate Maker ### - Counter with delay before opening and after closing, cycle or one shot mode
 
-- ###Master Clock### - Clock with BPM Tempo and time signature
+- ### Master Clock ### - Clock with BPM Tempo and time signature
 
 - ### Quad LFO ### - 4 LFO's in a compact panel with synced modes similar to Batumi
