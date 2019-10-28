@@ -37,7 +37,7 @@ Generally inputs are on the left and outputs on the right.
 
 - **[Chord](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Chord "Chord")** - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
 
-- **Gates** - Manual or remotely controllable gates
+- **[Gates](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Gates)** - Manual or remotely controllable gates
 
 - **Logic** - Various logic gates
 
