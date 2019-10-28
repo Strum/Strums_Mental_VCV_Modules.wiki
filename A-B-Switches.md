@@ -1,2 +1,2 @@
 ### A/B Switches
-![A/B Switches](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/ABswitches.png)
+![A/B Switches](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/ABSwitches.png)
