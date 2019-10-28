@@ -1,4 +1,4 @@
-![Mental Modules](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Module_set.png)
+![Mental Modules](https://github.com/Strum/Mental-Modules-Wiki-Graphic-Resources/blob/master/images/Module_set.PNG)
 
 ## Welcome to the Strum's Mental VCV Modules wiki ##
 
