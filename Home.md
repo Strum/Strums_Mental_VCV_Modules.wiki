@@ -77,7 +77,7 @@ Generally inputs are on the left and outputs on the right.
 
 - **[Counters](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Counters)** - for euclidean rhythms
 
-- **[Knobs](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Knobs)** - Outputs constants continous or stepped by integer or semitone, uni or bipolar
+- **[Knobs](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Knobs)** - Outputs constants continuous or stepped by integer or semitone, uni or bipolar
 
 - **[Gate Maker](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Gate-Maker)** - Counter with delay before opening and after closing, cycle or one shot mode
 
