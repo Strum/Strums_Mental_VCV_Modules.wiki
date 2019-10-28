@@ -35,7 +35,7 @@ Generally inputs are on the left and outputs on the right.
 
 ## Module List ##
 
-- ### Chord - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
+- **Chord** - Inspired by Q-Bit chord Eurorack module, takes input pitch and builds a chord from it based on various parameters and logic inputs.
 
 - ### Gates ### - Manual or remotely controllable gates
 
